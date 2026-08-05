@@ -884,6 +884,9 @@ h2::after {
 .reveal .skill-chip:nth-child(7)  { transition-delay: 0.47s; }
 .reveal .skill-chip:nth-child(8)  { transition-delay: 0.54s; }
 .reveal .skill-chip:nth-child(9)  { transition-delay: 0.61s; }
+.reveal .skill-chip:nth-child(10) { transition-delay: 0.68s; }
+.reveal .skill-chip:nth-child(11) { transition-delay: 0.75s; }
+.reveal .skill-chip:nth-child(12) { transition-delay: 0.82s; }
 
 /* ============================================================
    FOOTER
